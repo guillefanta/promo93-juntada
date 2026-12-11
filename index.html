@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Promo 1993 · Colegio Don Bosco · Despedida de año</title>
+<meta name="description" content="Egresados del Colegio Don Bosco, Promo 1993. Sábado 19 de diciembre, 12 hs, Bodega Flor del Prado, Cipolletti.">
+<meta property="og:title" content="Promo 1993 · Despedida de año">
+<meta property="og:description" content="Sábado 19/12 · 12 hs · Bodega Flor del Prado, Cipolletti">
+<meta property="og:image" content="assets/flor.jpg">
+<meta name="theme-color" content="#f7f2ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f7f2ea'/%3E%3Cg fill='%238bb0df'%3E%3Cellipse cx='32' cy='14' rx='5' ry='12'/%3E%3Cellipse cx='32' cy='50' rx='5' ry='12'/%3E%3Cellipse cx='14' cy='32' rx='12' ry='5'/%3E%3Cellipse cx='50' cy='32' rx='12' ry='5'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='5' fill='%23325e95'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7f2ea; --cream2:#efe7d8; --navy:#141a33; --blue:#325e95; --sky:#8bb0df;
+  --gold:#b8914f; --ink:#161922; --mute:#626262;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;padding:17px 30px;border:1px solid var(--blue);cursor:pointer;transition:.25s;font-family:var(--sans)}
+.btn:hover{background:var(--navy);border-color:var(--navy)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:var(--blue);color:#fff}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px 28px;transition:.3s}
+nav.on{background:rgba(247,242,234,.92);backdrop-filter:blur(8px);padding:12px 28px;box-shadow:0 1px 0 rgba(20,26,51,.08)}
+nav .m{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--navy);font-weight:500}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--navy);opacity:.75;transition:.2s}
+nav ul a:hover{opacity:1;color:var(--blue)}
+@media(max-width:640px){nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(139,176,223,.28),transparent 68%);top:-260px;right:-220px}
+.flower{width:70px;height:70px;margin:0 auto 26px;display:block}
+.bosco{height:175px;width:auto;margin:0 auto 22px;display:block}
+footer .flower{margin-bottom:10px}
+.hero h1{font-size:clamp(46px,9vw,112px);margin:22px 0 6px;letter-spacing:-.01em}
+.hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--blue);font-size:.56em;margin-top:10px}
+.hero .when{font-family:var(--serif);font-size:clamp(22px,3.2vw,34px);margin-top:34px;color:var(--navy)}
+.hero .where{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.count{display:flex;justify-content:center;gap:clamp(18px,4vw,46px);margin-top:62px}
+.count div{min-width:64px}
+.count b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(38px,6vw,64px);color:var(--navy);line-height:1}
+.count span{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.scroll{position:absolute;bottom:26px;left:50%;width:1px;height:44px;background:linear-gradient(var(--gold),transparent)}
+
+/* sections */
+section{padding:110px 0}
+.head{text-align:center;max-width:640px;margin:0 auto 64px}
+.head h2{font-size:clamp(36px,5.4vw,60px);margin-top:14px}
+.head p{margin-top:18px;color:var(--mute);font-size:17px}
+
+/* story */
+.story{background:#fff}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.photo{position:relative}
+.photo .arch{aspect-ratio:3/4;border-radius:999px 999px 0 0;background:url('assets/don-bosco.jpg') center 15%/cover;filter:saturate(.85)}
+.photo .circ{position:absolute;right:-26px;bottom:-26px;width:42%;aspect-ratio:1;border-radius:50%;border:8px solid #fff;background:url('assets/colegio.webp') 50% 44%/330% auto}
+.story p{color:var(--mute);font-size:18px;margin-top:20px}
+.story h2{font-size:clamp(34px,4.6vw,54px);margin-top:14px}
+.quote{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--blue);margin-top:30px;border-left:2px solid var(--sky);padding-left:20px;line-height:1.25}
+@media(max-width:820px){.story .grid{grid-template-columns:1fr;gap:56px}.photo{max-width:420px;margin:0 auto}}
+
+/* details */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(20,26,51,.12);border:1px solid rgba(20,26,51,.12)}
+.card{background:var(--cream);padding:38px 26px;text-align:center}
+.card .eyebrow{font-size:10px}
+.card h3{font-size:34px;margin:12px 0 8px}
+.card p{font-size:15px;color:var(--mute);line-height:1.5}
+@media(max-width:860px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}}
+
+/* place */
+.place{background:var(--navy);color:var(--cream)}
+.place h2{color:var(--cream)}
+.place .head p{color:rgba(247,242,234,.7)}
+.place .grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.place .addr{font-family:var(--serif);font-size:34px;line-height:1.1}
+.place .addr small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--sky);margin-top:14px}
+.place .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.place .btn.ghost{color:var(--cream);border-color:rgba(247,242,234,.4)}
+.place .btn.ghost:hover{background:var(--cream);color:var(--navy)}
+.place .btn{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.place .btn:hover{background:var(--cream);border-color:var(--cream);color:var(--navy)}
+.place .tip{margin-top:28px;font-size:15px;color:rgba(247,242,234,.65);border-top:1px solid rgba(247,242,234,.15);padding-top:18px}
+.map{aspect-ratio:4/3;border:0;width:100%;filter:grayscale(.35) contrast(1.05);background:#0e1328}
+@media(max-width:820px){.place .grid{grid-template-columns:1fr}}
+
+/* pay + rsvp */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:#fff;padding:46px 40px;border:1px solid rgba(20,26,51,.1)}
+.box h3{font-size:38px;margin:12px 0 10px}
+.box p{color:var(--mute);font-size:16px}
+.alias{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:26px 0 10px;padding:16px 20px;background:var(--cream);border:1px dashed var(--sky)}
+.alias code{font-family:var(--serif);font-size:28px;font-weight:600;color:var(--navy);letter-spacing:.01em;word-break:break-all}
+.alias button{background:none;border:0;color:var(--blue);font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.price{font-family:var(--serif);font-size:58px;color:var(--navy);line-height:1;margin-top:22px}
+.price small{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin-left:8px}
+form{display:grid;gap:14px;margin-top:24px}
+label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);display:grid;gap:6px;font-weight:500}
+input,select{font:400 17px var(--sans);padding:14px 16px;border:1px solid rgba(20,26,51,.2);background:var(--cream);color:var(--ink);outline:0;border-radius:0}
+input:focus,select:focus{border-color:var(--blue)}
+.deadline{display:inline-block;margin-top:6px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500}
+@media(max-width:820px){.two{grid-template-columns:1fr}.box{padding:34px 26px}}
+
+/* footer */
+footer{background:var(--navy);color:var(--cream);text-align:center;padding:70px 0 50px}
+footer .flower{opacity:.9}
+footer p{font-family:var(--serif);font-style:italic;font-size:26px;margin-top:6px}
+footer .links{margin-top:26px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+footer .links a{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--sky);border-bottom:1px solid transparent;padding-bottom:3px;transition:.2s}
+footer .links a:hover{border-color:var(--sky)}
+footer small{display:block;margin-top:36px;font-size:11px;letter-spacing:.16em;color:rgba(247,242,234,.45);text-transform:uppercase;line-height:1.9}
+
+.modal{position:fixed;inset:0;background:rgba(20,26,51,.6);display:none;place-items:center;z-index:30;padding:20px}
+.modal.on{display:grid}
+.modal .in{background:var(--cream);max-width:380px;width:100%;padding:36px 30px;text-align:center}
+.modal h3{font-size:34px;margin:10px 0 22px}
+.modal .opts{display:grid;gap:10px}
+.modal .opts a{display:block;padding:15px;border:1px solid var(--blue);color:var(--blue);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:.2s}
+.modal .opts a:hover{background:var(--blue);color:#fff}
+.modal .x{margin-top:18px;background:none;border:0;color:var(--mute);font:400 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:var(--navy);color:#fff;padding:14px 26px;font-size:13px;letter-spacing:.1em;opacity:0;pointer-events:none;transition:.35s;z-index:20}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="fl" viewBox="0 0 80 80"><g fill="#8bb0df" opacity=".95">
+<ellipse cx="40" cy="15" rx="5.5" ry="15"/><ellipse cx="40" cy="65" rx="5.5" ry="15"/><ellipse cx="15" cy="40" rx="15" ry="5.5"/><ellipse cx="65" cy="40" rx="15" ry="5.5"/>
+<ellipse cx="22" cy="22" rx="5" ry="14" transform="rotate(-45 22 22)"/><ellipse cx="58" cy="22" rx="5" ry="14" transform="rotate(45 58 22)"/><ellipse cx="22" cy="58" rx="5" ry="14" transform="rotate(45 22 58)"/><ellipse cx="58" cy="58" rx="5" ry="14" transform="rotate(-45 58 58)"/></g>
+<circle cx="40" cy="40" r="6" fill="#325e95"/></symbol></defs></svg>
+
+<nav id="nav">
+  <div class="m">Promo 1993</div>
+  <ul>
+    <li><a href="#detalles">Detalles</a></li>
+    <li><a href="#lugar">Lugar</a></li>
+    <li><a href="#pagar">Pagar</a></li>
+    <li><a href="#presente">Presente</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="wrap rv">
+    <img class="bosco" src="assets/silueta-don-bosco.svg" alt="Silueta de Don Bosco">
+    <div class="eyebrow">Colegio Don Bosco · Promo 1993</div>
+    <h1>Treinta y tres años<em>después, nos juntamos</em></h1>
+    <div class="when">Sábado 19 de diciembre de 2026 · 12 hs</div>
+    <div class="where">Bodega Flor del Prado · Cipolletti</div>
+    <div class="cta">
+      <a class="btn" href="#presente">Dar el presente</a>
+      <a class="btn ghost" href="https://maps.app.goo.gl/Vrsc7Kc6LDq57S4B9" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Cómo llegar</a>
+    </div>
+    <div class="count" id="count" aria-label="Cuenta regresiva">
+      <div><b id="d">--</b><span>días</span></div>
+      <div><b id="h">--</b><span>horas</span></div>
+      <div><b id="m">--</b><span>min</span></div>
+      <div><b id="s">--</b><span>seg</span></div>
+    </div>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<section class="story">
+  <div class="wrap grid">
+    <div class="photo rv"><div class="arch"></div><div class="circ"></div></div>
+    <div class="rv">
+      <div class="eyebrow">Egresados 1993</div>
+      <h2>Despedimos el año como corresponde</h2>
+      <p>Después de una reunión en LA SEDE, coordinamos este evento para que la promo 93 pueda cerrar el año entre amigos: una tarde larga, buena mesa y mucho para contarnos. Ya no hay timbre ni formación. Solo las ganas de vernos y brindar con un buen vino.</p>
+      <div class="quote">“La educación es cosa del corazón.”</div>
+    </div>
+  </div>
+</section>
+
+<section id="detalles">
+  <div class="wrap">
+    <div class="head rv"><div class="eyebrow">Lo que tenés que saber</div><h2>Detalles</h2></div>
+    <div class="cards rv">
+      <div class="card"><div class="eyebrow">Fecha</div><h3>19 / 12</h3><p>Sábado a las 12 hs.</p></div>
+      <div class="card"><div class="eyebrow">Tarjeta</div><h3>$40.000</h3><p>Picada, asado, ensalada y postre.</p></div>
+      <div class="card"><div class="eyebrow">Llevar</div><h3>Tus cosas</h3><p>Plato, vaso, cubiertos y las bebidas.</p></div>
+      <div class="card"><div class="eyebrow">Confirmá</div><h3>Hasta el 17/12</h3><p>Abonando al alias y dando el presente.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="place" id="lugar">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:48px"><div class="eyebrow" style="color:var(--sky)">Dónde</div></div>
+    <div class="grid rv">
+      <div>
+        <div class="addr">Bodega Flor del Prado<small>Canal de los Milicos 1368 · Cipolletti, Río Negro</small></div>
+        <div class="btns">
+          <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=-38.9467659,-68.0167154" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="tip">Si vas a brindar, organizá quién maneja o venite en remis.</div>
+      </div>
+      <iframe class="map" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=-38.9467659,-68.0167154&z=15&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="pagar">
+  <div class="wrap two">
+    <div class="box rv">
+      <div class="eyebrow">Pagar la tarjeta</div>
+      <h3>Transferencia</h3>
+      <p>Transferí al alias y pasanos el comprobante.</p>
+      <div class="price">$40.000<small>por persona</small></div>
+      <div class="alias"><code id="alias">guillefanta.nx</code><button type="button" id="copy">Copiar</button></div>
+      <span class="deadline">Hasta el 17 de diciembre</span>
+    </div>
+    <div class="box rv" id="presente">
+      <div class="eyebrow">Dar el presente</div>
+      <h3>¿Venís?</h3>
+      <p>Completá y se abre WhatsApp con el mensaje listo.</p>
+      <form id="rsvp">
+        <label>Nombre y apellido<input id="nom" required autocomplete="name" placeholder="Tu nombre"></label>
+        <label>¿Cuántos son?<select id="cant"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+        <label>¿Ya transferiste?<select id="pago"><option>Sí, ya transferí</option><option>Voy a transferir</option></select></label>
+        <button class="btn" type="submit">Confirmar por WhatsApp</button>
+      </form>
+      <button class="btn ghost" id="cal" type="button" style="margin-top:12px;width:100%">Agregar al calendario</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <svg class="flower"><use href="#fl"/></svg>
+  <p>Nos vemos el 19.</p>
+  <div class="links">
+    <a href="https://maps.app.goo.gl/Vrsc7Kc6LDq57S4B9" target="_blank" rel="noopener">Ubicación</a>
+    <a href="https://www.instagram.com/flordelprado.patagonia/" target="_blank" rel="noopener">Instagram de la bodega</a>
+    <a href="https://www.flordelprado.com.ar/index.php" target="_blank" rel="noopener">Flor del Prado</a>
+  </div>
+  <small>Promo 1993 · Colegio Don Bosco<br>Beber con moderación. Prohibida su venta a menores de 18 años.</small>
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Agregar al calendario">
+  <div class="in">
+    <div class="eyebrow">Agregar al calendario</div>
+    <h3>¿Con cuál?</h3>
+    <div class="opts">
+      <a id="c-google" target="_blank" rel="noopener">Google Calendar</a>
+      <a id="c-outlook" target="_blank" rel="noopener">Microsoft Outlook</a>
+      <a id="c-apple">Apple Calendar</a>
+    </div>
+    <button class="x" type="button" id="cx">Cerrar</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== Configuración ===== */
+const WA_GROUP  = "https://chat.whatsapp.com/CkEXZGFL85pKBxzjRttqHH";          // link de invitación del grupo, ej: "https://chat.whatsapp.com/XXXXXXXX". Con esto se abre el grupo y el mensaje queda copiado para pegar.
+const WA_NUMBER = "";          // (alternativa) número de una persona, con código de país. Si ambos están vacíos, WhatsApp deja elegir el chat o grupo con el texto ya escrito.
+const EVENT = new Date("2026-12-19T12:00:00-03:00");
+
+const $=id=>document.getElementById(id);
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2400)};
+
+/* nav */
+const nav=$('nav');addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>40),{passive:true});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+/* cuenta regresiva */
+function tick(){
+  let s=Math.max(0,Math.floor((EVENT-Date.now())/1000));
+  const p=n=>String(n).padStart(2,'0');
+  $('d').textContent=Math.floor(s/86400);$('h').textContent=p(Math.floor(s%86400/3600));
+  $('m').textContent=p(Math.floor(s%3600/60));$('s').textContent=p(s%60);
+}
+tick();setInterval(tick,1000);
+
+/* copiar alias */
+$('copy').onclick=async()=>{
+  const a=$('alias').textContent;
+  try{await navigator.clipboard.writeText(a)}catch(e){const r=document.createRange();r.selectNodeContents($('alias'));getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}
+  toast('Alias copiado: '+a);
+};
+
+/* presente por WhatsApp (grupo, persona o elegir chat) */
+$('rsvp').onsubmit=async e=>{
+  e.preventDefault();
+  const msg=`Hola! Soy ${$('nom').value.trim()}, de la Promo 93. Doy el presente para el sábado 19/12 en Flor del Prado. Somos ${$('cant').value}. ${$('pago').value}.`;
+  if(WA_GROUP){
+    try{await navigator.clipboard.writeText(msg)}catch(_){}
+    toast('Mensaje copiado: pegalo en el grupo');
+    setTimeout(()=>window.open(WA_GROUP,'_blank','noopener'),900);
+  }else{
+    const base=WA_NUMBER?`https://wa.me/${WA_NUMBER}`:'https://wa.me/';
+    window.open(`${base}?text=${encodeURIComponent(msg)}`,'_blank','noopener');
+  }
+};
+
+/* agregar al calendario: Google / Microsoft / Apple */
+const EV={t:'Promo 93 · Despedida de año',loc:'Bodega Flor del Prado, Canal de los Milicos 1368, Cipolletti',
+  d:'Tarjeta $40.000 (alias guillefanta.nx). Llevar plato, vaso, cubiertos y bebidas.',
+  start:'2026-12-19T12:00:00-03:00',end:'2026-12-19T20:00:00-03:00'};
+const q=encodeURIComponent;
+$('c-google').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(EV.t)}&dates=20261219T150000Z/20261219T230000Z&details=${q(EV.d)}&location=${q(EV.loc)}`;
+$('c-outlook').href=`https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rrv=addevent&subject=${q(EV.t)}&startdt=${q(EV.start)}&enddt=${q(EV.end)}&body=${q(EV.d)}&location=${q(EV.loc)}`;
+$('c-apple').onclick=()=>{
+  const esc=t=>t.replace(/,/g,'\\,');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Promo93//ES','BEGIN:VEVENT','UID:promo93-20261219@donbosco',
+  'DTSTAMP:20261210T000000Z','DTSTART:20261219T150000Z','DTEND:20261219T230000Z','SUMMARY:'+esc(EV.t),
+  'LOCATION:'+esc(EV.loc),'DESCRIPTION:'+esc(EV.d),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='promo93-19-12.ics';a.click();
+  $('modal').classList.remove('on');
+};
+$('cal').onclick=()=>$('modal').classList.add('on');
+$('cx').onclick=()=>$('modal').classList.remove('on');
+$('modal').onclick=e=>{if(e.target.id==='modal')$('modal').classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key==='Escape')$('modal').classList.remove('on')});
+</script>
+</body>
+</html>

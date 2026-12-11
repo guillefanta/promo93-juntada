@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 736 770" role="img" aria-label="Silueta de Don Bosco">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8bb0df"/><stop offset="1" stop-color="#325e95"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="k"><rect x="0" y="50" width="736" height="770" fill="url(#f)"/></mask></defs>
+<g mask="url(#k)"><path d="M514,111 L448,72 L386,63 L369,63 L301,78 L232,123 L220,135 L177,203 L161,256 L161,273 L167,323 L180,344 L189,414 L203,447 L213,456 L224,459 L229,464 L232,484 L241,512 L241,530 L235,539 L226,544 L212,577 L204,585 L104,616 L70,629 L11,657 L0,658 L0,819 L735,819 L735,786 L718,784 L688,758 L665,743 L657,734 L654,718 L636,701 L589,682 L511,641 L480,628 L473,618 L469,589 L470,555 L494,521 L501,501 L507,472 L512,467 L522,464 L529,454 L548,377 L551,351 L561,334 L569,280 L569,259 L560,192 L523,120Z" fill="url(#g)"/>
+<path d="M226,545 L470,585 L470,616 L385,660 L310,622 L226,583Z" fill="#f7f2ea" opacity=".92"/></g></svg>
