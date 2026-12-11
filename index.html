@@ -242,7 +242,6 @@ footer small{display:block;margin-top:36px;font-size:11px;letter-spacing:.16em;c
       <p>Completá y se abre WhatsApp con el mensaje listo.</p>
       <form id="rsvp">
         <label>Nombre y apellido<input id="nom" required autocomplete="name" placeholder="Tu nombre"></label>
-        <label>¿Cuántos son?<select id="cant"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
         <label>¿Ya transferiste?<select id="pago"><option>Sí, ya transferí</option><option>Voy a transferir</option></select></label>
         <button class="btn" type="submit">Confirmar por WhatsApp</button>
       </form>
@@ -310,7 +309,7 @@ $('copy').onclick=async()=>{
 /* presente por WhatsApp (grupo, persona o elegir chat) */
 $('rsvp').onsubmit=async e=>{
   e.preventDefault();
-  const msg=`Hola! Soy ${$('nom').value.trim()}, de la Promo 93. Doy el presente para el sábado 19/12 en Flor del Prado. Somos ${$('cant').value}. ${$('pago').value}.`;
+  const msg=`Hola! Soy ${$('nom').value.trim()}, de la Promo 93. Doy el presente para el sábado 19/12 en Flor del Prado. ${$('pago').value}.`;
   if(WA_GROUP){
     try{await navigator.clipboard.writeText(msg)}catch(_){}
     toast('Mensaje copiado: pegalo en el grupo');
